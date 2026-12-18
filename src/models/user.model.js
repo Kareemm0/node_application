@@ -1,12 +1,12 @@
 const prisma = require('../prisma');
 
-async function findByemail(email : string) {
+async function findByemail(email) {
     return await prisma.user.findUnique({
         where: { email },
     });
 }
 
-async function createUser(email : string, name : string, passwordHash : string) {
+async function createUser(email , name , passwordHash ) {
     return await prisma.user.create({
         data: {
             email,

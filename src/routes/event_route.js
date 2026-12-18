@@ -1,6 +1,6 @@
 const express = require("express");
 const requireAuth = require("../middleware/requireAuth");
-const eventController = require("../controllers/event.controller");
+const eventController = require("../controllers/event_controller");
 
 const router = express.Router();
 
